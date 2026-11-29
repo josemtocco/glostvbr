@@ -227,8 +227,6 @@ https://tv02.zas.media:1936/tvonix/tvonix/playlist.m3u8
 https://video04.logicahost.com.br/tvpopular/tvpopular/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-pampa" tvg-name="TV Pampa" tvg-logo="https://glostv.com/wp-content/uploads/TV-pampa.webp" group-title="Variedades",TV Pampa
 https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-pantanal" tvg-name="TV pantanal" tvg-logo="https://glostv.com/wp-content/uploads/Tv-pantanal.webp" group-title="Variedades",TV pantanal
-https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-pantanal-ms" tvg-name="TV Pantanal MS" tvg-logo="https://glostv.com/wp-content/uploads/tV-pantanal-ms.webp" group-title="Variedades",TV Pantanal MS
 https://59d39900ebfb8.streamlock.net/tvpantanalms/tvpantanalms/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-paraense" tvg-name="TV Paraense" tvg-logo="https://glostv.com/wp-content/uploads/TV-paraense-1-150x150.webp" group-title="Variedades",TV Paraense
