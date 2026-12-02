@@ -305,6 +305,8 @@ https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 #EXTINF:-1 tvg-id="bs-tv-online" tvg-name="BS-TV Online" tvg-logo="https://glostv.com/wp-content/uploads/bs-TV-online.webp" group-title="Filmes",BS-TV Online
 https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
+#EXTINF:-1 tvg-id="canal-29" tvg-name="Canal 29" tvg-logo="https://glostv.com/wp-content/uploads/canal-29-1.webp" group-title="Filmes",Canal 29
+https://stmv1.srvif.com/channel80s/channel80s/playlist.m3u8
 #EXTINF:-1 tvg-id="classique-tv" tvg-name="Classique TV" tvg-logo="https://glostv.com/wp-content/uploads/classique-1-1.webp" group-title="Filmes",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 tvg-id="clouding-tv" tvg-name="Clouding TV" tvg-logo="https://glostv.com/wp-content/uploads/rede-clouding-TV.webp" group-title="Filmes",Clouding TV
@@ -463,6 +465,8 @@ https://6836041ea1117.streamlock.net/tvgazeta/tvgazeta/playlist.m3u8
 https://stream.ecast.com.br/nova-tv/index.m3u8
 #EXTINF:-1 tvg-id="tv-parana-turismo" tvg-name="TV Paraná Turismo" tvg-logo="https://glostv.com/wp-content/uploads/TV-parana-Turismo.webp" group-title="Cultura",TV Paraná Turismo
 https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
+#EXTINF:-1 tvg-id="tv-pocos" tvg-name="TV Poços" tvg-logo="https://glostv.com/wp-content/uploads/TV-pocos.webp" group-title="Cultura",TV Poços
+https://video01.logicahost.com.br/tvpocos/tvpocos/playlist.m3u8
 #EXTINF:-1 tvg-id="tvbe-tv-brasil" tvg-name="TVBE (TV Brasil)" tvg-logo="https://glostv.com/wp-content/uploads/TVBE-1.webp" group-title="Cultura",TVBE (TV Brasil)
 https://stmv1.samcast.com.br/junior5083/junior5083/playlist.m3u8
 #EXTINF:-1 tvg-id="tvcb-digital" tvg-name="TVCB Digital" tvg-logo="https://glostv.com/wp-content/uploads/TVCB.webp" group-title="Cultura",TVCB Digital
@@ -578,7 +582,7 @@ https://stmv2.samcast.com.br/radiopentecostes/radiopentecostes/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-seculo-21" tvg-name="TV SÉCULO 21" tvg-logo="https://glostv.com/wp-content/uploads/seculo-21.webp" group-title="Catolica",TV SÉCULO 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-vianney-ao-vivo" tvg-name="TV Vianney" tvg-logo="https://glostv.com/wp-content/uploads/TV-vianney.webp" group-title="Catolica",TV Vianney
-https://58c8a6b3c74e2.streamlock.net:1936/paroquiavianney/smil:paroquiavianney.smil/playlist.m3u8
+https://cpbr.appflux.com.br:2000/hls/paroquiavianneylive/paroquiavianneylive.m3u8
 #EXTINF:-1 tvg-id="bem-mais-tv" tvg-name="Bem Mais TV" tvg-logo="https://glostv.com/wp-content/uploads/bem-mais-Tv-ao-vivo.webp" group-title="Publicos",Bem Mais TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-id="canal-gov" tvg-name="Canal Gov" tvg-logo="https://glostv.com/wp-content/uploads/canal-gov.webp" group-title="Publicos",Canal Gov
@@ -620,6 +624,6 @@ https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
 #EXTINF:-1 tvg-id="1001-noites" tvg-name="1001 Noites" tvg-logo="https://glostv.com/wp-content/uploads/1001-noites.webp" group-title="Televendas",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="tv-gazin-ao-vivo" tvg-name="TV Gazin" tvg-logo="https://glostv.com/wp-content/uploads/Tv-Gazin.webp" group-title="Televendas",TV Gazin
-https://caikron.com.br:19360/floripa/canal2.m3u8
+https://spectra.axonglobal.io/live/ax_tvgazin_ju3t/llhls.m3u8
 #EXTINF:-1 tvg-id="tv-tudo-bh" tvg-name="TV Tudo BH" tvg-logo="https://glostv.com/wp-content/uploads/TV-Tudo.webp" group-title="Televendas",TV Tudo BH
 https://tv02.zas.media:1936/tvtudo/tvtudo/playlist.m3u8
