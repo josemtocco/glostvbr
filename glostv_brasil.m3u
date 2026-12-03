@@ -161,6 +161,8 @@ https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 https://radios.braviahost.com.br:2020/hls/tvclubern/tvclubern.m3u8
 #EXTINF:-1 tvg-id="tv-comunitaria-de-brasilia" tvg-name="TV Comunitária de Brasília" tvg-logo="https://glostv.com/wp-content/uploads/TV-de-Brasilia-1.webp" group-title="Variedades",TV Comunitária de Brasília
 https://5b7f3c45ab7c2.streamlock.net/8008/ngrp:8008/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="tv-conquista-rede-record" tvg-name="TV Conquista (Rede Record)" tvg-logo="https://glostv.com/wp-content/uploads/tv-conquista-150x150.webp" group-title="Variedades",TV Conquista (Rede Record)
+https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8
 #EXTINF:-1 tvg-id="tv-curuca" tvg-name="TV Curuça" tvg-logo="https://glostv.com/wp-content/uploads/TV-Curuca.webp" group-title="Variedades",TV Curuça
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-diversidade" tvg-name="TV Diversidade" tvg-logo="https://glostv.com/wp-content/uploads/tv-diversidade-1-1.webp" group-title="Variedades",TV Diversidade
@@ -181,6 +183,8 @@ https://video05.logicahost.com.br/tvgeral/tvgeral/playlist.m3u8
 https://tv01.zas.media:1936/gideoes/gideoes/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-guajara" tvg-name="TV Guajará SBT PA" tvg-logo="https://glostv.com/wp-content/uploads/TV-Guajara-2.webp" group-title="Variedades",TV Guajará SBT PA
 https://video05.logicahost.com.br/tvguajara/tvguajara/main_stream.m3u8
+#EXTINF:-1 tvg-id="tv-guananbi-band-ms" tvg-name="TV Guanandi (Band MS)" tvg-logo="https://glostv.com/wp-content/uploads/guanandi-150x150.webp" group-title="Variedades",TV Guanandi (Band MS)
+https://cpbr.appflux.com.br:2000/hls/tvimslive/tvimslive.m3u8
 #EXTINF:-1 tvg-id="tv-guarulhos-ao-vivo" tvg-name="TV Guarulhos" tvg-logo="https://glostv.com/wp-content/uploads/TV-Guarulhos.webp" group-title="Variedades",TV Guarulhos
 https://br5093.streamingdevideo.com.br/tvguarulhos/tvguarulhos/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-hortolandia-ao-vivo" tvg-name="TV Hortolândia" tvg-logo="https://glostv.com/wp-content/uploads/TV-Hortolandia.webp" group-title="Variedades",TV Hortolândia
@@ -255,6 +259,8 @@ https://br5093.streamingdevideo.com.br/tvtododia/tvtododia/playlist.m3u8
 https://br5093.streamingdevideo.com.br/tvv/tvv/playlist.m3u8
 #EXTINF:-1 tvg-id="tvc-jau" tvg-name="TVC Jaú" tvg-logo="https://glostv.com/wp-content/uploads/TVC-Jau.webp" group-title="Variedades",TVC Jaú
 https://cdn.live.br1.jmvstream.com/w/LVW-10889/LVW10889_2WEZNQGi20/playlist.m3u8
+#EXTINF:-1 tvg-id="tvc-tv-concordia" tvg-name="TVC TV Concórdia" tvg-logo="https://glostv.com/wp-content/uploads/TV-concordia-150x150.webp" group-title="Variedades",TVC TV Concórdia
+https://rdcbn.brasilstream.com.br/hls/rdcbn/index.m3u8
 #EXTINF:-1 tvg-id="tvci" tvg-name="TVCI" tvg-logo="https://glostv.com/wp-content/uploads/TVCI2.png" group-title="Variedades",TVCI
 https://cpbr.appflux.com.br:2000/hls/tvcilive/tvcilive.m3u8
 #EXTINF:-1 tvg-id="tvcom" tvg-name="TVCOM" tvg-logo="https://glostv.com/wp-content/uploads/tv-COM.webp" group-title="Variedades",TVCOM
@@ -479,6 +485,8 @@ https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/playlist.m3u8
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="canal-saude" tvg-name="Canal Saúde" tvg-logo="https://glostv.com/wp-content/uploads/canal-saude-1.webp" group-title="Educativos",Canal Saúde
 https://cdn.aws.eitvcloud.com/account351-i1495/event/canalsaude/format720p.m3u8
+#EXTINF:-1 tvg-id="educativa-ms" tvg-name="Educativa MS" tvg-logo="https://glostv.com/wp-content/uploads/educativa-150x150.webp" group-title="Educativos",Educativa MS
+https://stream01.digilab.com.br/fertel/live/playlist.m3u8
 #EXTINF:-1 tvg-id="guia-tv" tvg-name="Guia TV" tvg-logo="https://glostv.com/wp-content/uploads/guia-TV.webp" group-title="Educativos",Guia TV
 https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-mais-news" tvg-name="TV Mais News" tvg-logo="https://glostv.com/wp-content/uploads/TV-mais-news.webp" group-title="Educativos",TV Mais News
