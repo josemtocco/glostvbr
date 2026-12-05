@@ -583,8 +583,6 @@ https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
 https://video08.logicahost.com.br/redeimaculada/redeimaculada/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-novo-milenio" tvg-name="TV Novo Milênio" tvg-logo="https://glostv.com/wp-content/uploads/TV-novo-milenio-1.webp" group-title="Catolica",TV Novo Milênio
 https://5a57bda70564a.streamlock.net/mileniotv/mileniotv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-pai-eterno" tvg-name="TV Pai Eterno" tvg-logo="https://glostv.com/wp-content/uploads/Tv-pai-eterno-1.webp" group-title="Catolica",TV Pai Eterno
-https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-pentecostes" tvg-name="TV Pentecostes" tvg-logo="https://glostv.com/wp-content/uploads/TV-Pentecostes.webp" group-title="Catolica",TV Pentecostes
 https://stmv2.samcast.com.br/radiopentecostes/radiopentecostes/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-seculo-21" tvg-name="TV SÉCULO 21" tvg-logo="https://glostv.com/wp-content/uploads/seculo-21.webp" group-title="Catolica",TV SÉCULO 21
