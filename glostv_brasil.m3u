@@ -211,6 +211,8 @@ https://virtues.live:1936/tvmar/tvmar/playlist.m3u8
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-marrecas" tvg-name="TV Marrecas" tvg-logo="https://glostv.com/wp-content/uploads/tv-marrecas-2-1.webp" group-title="Variedades",TV Marrecas
 https://video03.logicahost.com.br/tvmarrecas/tvmarrecas/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-max" tvg-name="TV MAX" tvg-logo="https://glostv.com/wp-content/uploads/TV-Max.webp" group-title="Variedades",TV MAX
+https://video09.logicahost.com.br/tvmax/tvmax/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-meio-norte" tvg-name="TV Meio Norte" tvg-logo="https://glostv.com/wp-content/uploads/TV_Meio_Norte_2025_logo-2.webp" group-title="Variedades",TV Meio Norte
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="tv-metropole" tvg-name="TV Metrópole" tvg-logo="https://glostv.com/wp-content/uploads/Tv-metropole.webp" group-title="Variedades",TV Metrópole
@@ -383,8 +385,6 @@ https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
 #EXTINF:-1 tvg-id="otaku-sign-tv" tvg-name="Otaku Sign TV" tvg-logo="https://glostv.com/wp-content/uploads/otaku-1.webp" group-title="Desenhos",Otaku Sign TV
 https://stmv1.srvif.com/anime/anime/playlist.m3u8
-#EXTINF:-1 tvg-id="retro-cartoon" tvg-name="Retrô Cartoon" tvg-logo="https://glostv.com/wp-content/uploads/retro.webp" group-title="Desenhos",Retrô Cartoon
-https://stmv1.video.brstream.com.br/retrotv/retrotv/playlist.m3u8
 #EXTINF:-1 tvg-id="toon-goggles-em-portugues" tvg-name="Toon Goggles em português" tvg-logo="https://glostv.com/wp-content/uploads/tg-150x150.webp" group-title="Desenhos",Toon Goggles em português
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=274
 #EXTINF:-1 tvg-id="web-tv-xtreme" tvg-name="Web TV Xtreme" tvg-logo="https://glostv.com/wp-content/uploads/xTREMETV-150x150.webp" group-title="Desenhos",Web TV Xtreme
