@@ -131,6 +131,8 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-antena-10" tvg-name="TV Antena 10" tvg-logo="https://glostv.com/wp-content/uploads/antena10.webp" group-title="Variedades",TV Antena 10
 https://srt01.logicahost.com.br/a10mais/index.m3u8
+#EXTINF:-1 tvg-id="tv-arapuan" tvg-name="TV Arapuan" tvg-logo="https://glostv.com/wp-content/uploads/TV-Arapuan-2.webp" group-title="Variedades",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-aratu" tvg-name="TV Aratu" tvg-logo="https://glostv.com/wp-content/uploads/TV-Aratu.webp" group-title="Variedades",TV Aratu
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-avant" tvg-name="TV Avant" tvg-logo="https://glostv.com/wp-content/uploads/Avant.webp" group-title="Variedades",TV Avant
@@ -179,6 +181,8 @@ https://video08.logicahost.com.br/tvc21/tvc21/playlist.m3u8
 https://video05.logicahost.com.br/tvgeral/tvgeral/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-gideoes" tvg-name="TV Gideões" tvg-logo="https://glostv.com/wp-content/uploads/Gideoes.webp" group-title="Variedades",TV Gideões
 https://tv01.zas.media:1936/gideoes/gideoes/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-grande-rede" tvg-name="TV Grande Rede" tvg-logo="https://glostv.com/wp-content/uploads/tv-grande.webp" group-title="Variedades",TV Grande Rede
+https://cdn-ronaldo-8623-1.ciclano.io:1443/ronaldo-8623-1/ronaldo-8623-1/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-guajara" tvg-name="TV Guajará SBT PA" tvg-logo="https://glostv.com/wp-content/uploads/TV-Guajara-2.webp" group-title="Variedades",TV Guajará SBT PA
 https://video05.logicahost.com.br/tvguajara/tvguajara/main_stream.m3u8
 #EXTINF:-1 tvg-id="tv-guananbi-band-ms" tvg-name="TV Guanandi (Band MS)" tvg-logo="https://glostv.com/wp-content/uploads/guanandi-150x150.webp" group-title="Variedades",TV Guanandi (Band MS)
@@ -249,6 +253,8 @@ https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
 https://live.cdn.upx.com/7550/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sete-lagoas" tvg-name="TV sete Lagoas" tvg-logo="https://glostv.com/wp-content/uploads/TV-sete-Lagoas-.webp" group-title="Variedades",TV sete Lagoas
 https://video04.logicahost.com.br/santiagoproducoes/santiagoproducoes/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-sul" tvg-name="TV Sul" tvg-logo="https://glostv.com/wp-content/uploads/TV-Sul.webp" group-title="Variedades",TV Sul
+https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-todo-dia" tvg-name="TV Todo Dia" tvg-logo="https://glostv.com/wp-content/uploads/tododia.webp" group-title="Variedades",TV Todo Dia
 https://br5093.streamingdevideo.com.br/tvtododia/tvtododia/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-votorantim" tvg-name="TV Votorantim" tvg-logo="https://glostv.com/wp-content/uploads/TV-Votorantim.webp" group-title="Variedades",TV Votorantim
@@ -485,6 +491,8 @@ https://stream01.digilab.com.br/fertel/live/playlist.m3u8
 https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-mais-news" tvg-name="TV Mais News" tvg-logo="https://glostv.com/wp-content/uploads/TV-mais-news.webp" group-title="Educativos",TV Mais News
 https://video05.logicahost.com.br/tvmais01/tvmais01/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-o-povo" tvg-name="TV O Povo" tvg-logo="https://glostv.com/wp-content/uploads/TV-o-povo.webp" group-title="Educativos",TV O Povo
+https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 #EXTINF:-1 tvg-id="tv-preve" tvg-name="TV Preve" tvg-logo="https://glostv.com/wp-content/uploads/TV-preve.webp" group-title="Educativos",TV Preve
 https://video01.brascast.com/paulispar7372/paulispar7372/playlist.m3u8
 #EXTINF:-1 tvg-id="tvc-panorama" tvg-name="TVC Panorama" tvg-logo="https://glostv.com/wp-content/uploads/tvc-panorama.webp" group-title="Educativos",TVC Panorama
