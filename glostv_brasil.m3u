@@ -521,8 +521,6 @@ https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 https://video11.logicahost.com.br/redeadvir01/redeadvir01/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-boas-novas" tvg-name="Rede Boas Novas" tvg-logo="https://glostv.com/wp-content/uploads/boa-nova-TV.webp" group-title="Evangelica",Rede Boas Novas
 https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
-#EXTINF:-1 tvg-id="rede-de-radio-e-tv-web-jesus-cristo-para-as-nacoes" tvg-name="Rede de Rádio e TV Web Jesus Cristo" tvg-logo="https://glostv.com/wp-content/uploads/web-e-radio-TV-1.webp" group-title="Evangelica",Rede de Rádio e TV Web Jesus Cristo
-https://stmv4.liveplushd.com.br/robertomaciel/robertomaciel/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-gospel" tvg-name="Rede Gospel" tvg-logo="https://glostv.com/wp-content/uploads/REDE-GOSPEL-1-1.webp" group-title="Evangelica",Rede Gospel
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-mais-familia" tvg-name="Rede Mais Família" tvg-logo="https://glostv.com/wp-content/uploads/rede-mais.webp" group-title="Evangelica",Rede Mais Família
