@@ -385,6 +385,8 @@ https://stream.ichibansys.com:3764/hybrid/play.m3u8
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="lucas-tv" tvg-name="Lucas TV" tvg-logo="https://glostv.com/wp-content/uploads/lucas-TV-1-1.webp" group-title="Desenhos",Lucas TV
 https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
+#EXTINF:-1 tvg-id="ministerio-infantil-tv" tvg-name="Ministério Infantil TV" tvg-logo="https://glostv.com/wp-content/uploads/MITV-2-150x150.webp" group-title="Desenhos",Ministério Infantil TV
+https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTINF:-1 tvg-id="otaku-sign-tv" tvg-name="Otaku Sign TV" tvg-logo="https://glostv.com/wp-content/uploads/otaku-1.webp" group-title="Desenhos",Otaku Sign TV
 https://stmv1.srvif.com/anime/anime/playlist.m3u8
 #EXTINF:-1 tvg-id="toon-goggles-em-portugues" tvg-name="Toon Goggles em português" tvg-logo="https://glostv.com/wp-content/uploads/tg-150x150.webp" group-title="Desenhos",Toon Goggles em português
