@@ -403,6 +403,8 @@ https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/in
 https://amg00627-amg00627c75-amgplt0778.playout.now3.amagi.tv/1080p-por/index.m3u8
 #EXTINF:-1 tvg-id="tvideonews" tvg-name="TVídeoNews" tvg-logo="https://glostv.com/wp-content/uploads/unnamed-4-2.webp" group-title="Documentarios",TVídeoNews
 https://video01.logicahost.com.br/tvideonews/tvideonews/chunklist_w1992804748.m3u8
+#EXTINF:-1 tvg-id="agitomax-tv" tvg-name="AGITOMAX TV" tvg-logo="https://glostv.com/wp-content/uploads/agito-max.webp" group-title="Musica",AGITOMAX TV
+https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8
 #EXTINF:-1 tvg-id="betelhost-sertanejo" tvg-name="Betelhost Sertanejo" tvg-logo="https://glostv.com/wp-content/uploads/Betelhost-Sertanejo.webp" group-title="Musica",Betelhost Sertanejo
 https://srv3.zcast.com.br/betelhostbr/betelhostbr/playlist.m3u8
 #EXTINF:-1 tvg-id="cariri-tv" tvg-name="Cariri TV" tvg-logo="https://glostv.com/wp-content/uploads/Cariri-TV.webp" group-title="Musica",Cariri TV
