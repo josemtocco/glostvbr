@@ -407,6 +407,8 @@ https://video01.logicahost.com.br/tvideonews/tvideonews/chunklist_w1992804748.m3
 https://stmv2.samcast.com.br/agitomax/agitomax/playlist.m3u8
 #EXTINF:-1 tvg-id="betelhost-sertanejo" tvg-name="Betelhost Sertanejo" tvg-logo="https://glostv.com/wp-content/uploads/Betelhost-Sertanejo.webp" group-title="Musica",Betelhost Sertanejo
 https://srv3.zcast.com.br/betelhostbr/betelhostbr/playlist.m3u8
+#EXTINF:-1 tvg-id="blink-102-fm" tvg-name="Blink 102 FM" tvg-logo="https://glostv.com/wp-content/uploads/blink-102FM.webp" group-title="Musica",Blink 102 FM
+https://5ad482a77183d.streamlock.net/blinkblink.com.br/blinkblink.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="cariri-tv" tvg-name="Cariri TV" tvg-logo="https://glostv.com/wp-content/uploads/Cariri-TV.webp" group-title="Musica",Cariri TV
 https://video05.logicahost.com.br/cariritv/cariritv/playlist.m3u8
 #EXTINF:-1 tvg-id="kpop-tv-play-ao-vivo" tvg-name="Kpop TV Play" tvg-logo="https://glostv.com/wp-content/uploads/k-pop.webp" group-title="Musica",Kpop TV Play
