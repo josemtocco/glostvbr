@@ -41,6 +41,8 @@ https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 #EXTINF:-1 tvg-id="imob-tv" tvg-name="Imob TV" tvg-logo="https://glostv.com/wp-content/uploads/Poa-News-1.webp" group-title="Variedades",Imob TV
 https://stmv2.srvif.com/mm03132026/mm03132026/playlist.m3u8
+#EXTINF:-1 tvg-id="ktv-brasil" tvg-name="KTV Brasil" tvg-logo="https://glostv.com/wp-content/uploads/kTV.webp" group-title="Variedades",KTV Brasil
+https://stmv1.samcast.com.br/paulohenrique5216/paulohenrique5216/playlist.m3u8
 #EXTINF:-1 tvg-id="latina-sat" tvg-name="Latina Sat" tvg-logo="https://glostv.com/wp-content/uploads/latina-sat.webp" group-title="Variedades",Latina Sat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
 #EXTINF:-1 tvg-id="lider-tv" tvg-name="Líder TV" tvg-logo="https://glostv.com/wp-content/uploads/lider-TV.webp" group-title="Variedades",Líder TV
@@ -479,6 +481,8 @@ https://stream.ecast.com.br/nova-tv/index.m3u8
 https://aovivo.paranaeducativa.pr.gov.br/hls/tve.m3u8
 #EXTINF:-1 tvg-id="tv-pocos" tvg-name="TV Poços" tvg-logo="https://glostv.com/wp-content/uploads/TV-pocos.webp" group-title="Cultura",TV Poços
 https://video01.logicahost.com.br/tvpocos/tvpocos/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-sao-raimundo" tvg-name="TV São Raimundo" tvg-logo="https://glostv.com/wp-content/uploads/raimundo-1-1.webp" group-title="Cultura",TV São Raimundo
+https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 #EXTINF:-1 tvg-id="tvbe-tv-brasil" tvg-name="TVBE (TV Brasil)" tvg-logo="https://glostv.com/wp-content/uploads/TVBE-1.webp" group-title="Cultura",TVBE (TV Brasil)
 https://stmv1.samcast.com.br/junior5083/junior5083/playlist.m3u8
 #EXTINF:-1 tvg-id="tvcb-digital" tvg-name="TVCB Digital" tvg-logo="https://glostv.com/wp-content/uploads/TVCB.webp" group-title="Cultura",TVCB Digital
