@@ -293,8 +293,6 @@ https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.
 https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-id="record-news" tvg-name="Record News" tvg-logo="https://glostv.com/wp-content/uploads/2025/06/record-news.webp" group-title="Noticias",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 tvg-id="record-news-es" tvg-name="Record News ES" tvg-logo="https://glostv.com/wp-content/uploads/record-news-espirito-santo-1-150x150.webp" group-title="Noticias",Record News ES
-https://5cf4a2c2512a2.streamlock.net/8016/8016/playlist.m3u8
 #EXTINF:-1 tvg-id="sbt-news" tvg-name="SBT News" tvg-logo="https://glostv.com/wp-content/uploads/sbt-news-2.webp" group-title="Noticias",SBT News
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-id="tv-cidade-verde" tvg-name="TV Cidade Verde" tvg-logo="https://glostv.com/wp-content/uploads/TV-cidade-verde-1.webp" group-title="Noticias",TV Cidade Verde
@@ -547,6 +545,8 @@ https://stream.ecast.com.br/rit-tv/index.m3u8
 https://stmv1.voxtvhd.com.br/tvadoradorgospel/tvadoradorgospel/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-avivando-nacoes" tvg-name="TV Avivando Nações" tvg-logo="https://glostv.com/wp-content/uploads/TV-avivando-nacoes-Copia.webp" group-title="Evangelica",TV Avivando Nações
 https://video04.logicahost.com.br/tvavivandonacoes/tvavivandonacoes/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-boas-novas-amazonas" tvg-name="TV Boas Novas Amazonas" tvg-logo="https://glostv.com/wp-content/uploads/boa-nova-TV.webp" group-title="Evangelica",TV Boas Novas Amazonas
+https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-cachoeira-ao-vivo" tvg-name="TV Cachoeira" tvg-logo="https://glostv.com/wp-content/uploads/TV-Cachoeira.webp" group-title="Evangelica",TV Cachoeira
 https://streamtv.novotempo.com/CDN-TV-PT/smil:tvnovotempo.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-cristo-vive" tvg-name="TV Cristo Vive" tvg-logo="https://glostv.com/wp-content/uploads/igreja-evangelica.webp" group-title="Evangelica",TV Cristo Vive
@@ -587,6 +587,8 @@ https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
 https://video08.logicahost.com.br/redeimaculada/redeimaculada/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-novo-milenio" tvg-name="TV Novo Milênio" tvg-logo="https://glostv.com/wp-content/uploads/TV-novo-milenio-1.webp" group-title="Catolica",TV Novo Milênio
 https://5a57bda70564a.streamlock.net/mileniotv/mileniotv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-pai-eterno" tvg-name="TV Pai Eterno" tvg-logo="https://glostv.com/wp-content/uploads/Tv-pai-eterno-1.webp" group-title="Catolica",TV Pai Eterno
+https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-pentecostes" tvg-name="TV Pentecostes" tvg-logo="https://glostv.com/wp-content/uploads/TV-Pentecostes.webp" group-title="Catolica",TV Pentecostes
 https://stmv2.samcast.com.br/radiopentecostes/radiopentecostes/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-seculo-21" tvg-name="TV SÉCULO 21" tvg-logo="https://glostv.com/wp-content/uploads/seculo-21.webp" group-title="Catolica",TV SÉCULO 21
