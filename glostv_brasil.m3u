@@ -199,8 +199,6 @@ https://live.tvinterior.com.br/hls/stream.m3u8
 https://stmv1.paineldevideo.com.br/liberdaderadioetv/liberdaderadioetv/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-life-america" tvg-name="TV Life América" tvg-logo="https://glostv.com/wp-content/uploads/TV-Life-1-1-150x150.png" group-title="Variedades",TV Life América
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8
-#EXTINF:-1 tvg-id="tv-litoral" tvg-name="TV Litoral" tvg-logo="https://glostv.com/wp-content/uploads/TV-Litoral-1.webp" group-title="Variedades",TV Litoral
-https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-maceio" tvg-name="TV Maceió" tvg-logo="https://glostv.com/wp-content/uploads/TV-maceio.webp" group-title="Variedades",TV Maceió
 https://srv5.zcast.com.br/paulo4100/paulo4100/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-mais-brasil" tvg-name="TV Mais Brasil" tvg-logo="https://glostv.com/wp-content/uploads/TV-Mais-Brasil.webp" group-title="Variedades",TV Mais Brasil
@@ -413,8 +411,6 @@ https://video05.logicahost.com.br/cariritv/cariritv/playlist.m3u8
 https://d1243acc59954ef9bdd02bd9d13025cb.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-br_NewKPop/playlist.m3u8
 #EXTINF:-1 tvg-id="radio-natureza-fm" tvg-name="Natureza FM" tvg-logo="https://glostv.com/wp-content/uploads/canal-natureza.webp" group-title="Musica",Natureza FM
 https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
-#EXTINF:-1 tvg-id="nova-era-webtv" tvg-name="Nova Era WEBTV" tvg-logo="https://glostv.com/wp-content/uploads/nova-era1-1.webp" group-title="Musica",Nova Era WEBTV
-https://stmv1.conectastreaming.com/novaera/novaera/playlist.m3u8
 #EXTINF:-1 tvg-id="q-fm" tvg-name="Q FM" tvg-logo="https://glostv.com/wp-content/uploads/Q-FM.webp" group-title="Musica",Q FM
 https://qfm.sistemasgerais.com.br//hlsq/index.m3u8
 #EXTINF:-1 tvg-id="radio-clube-1005-fm" tvg-name="Rádio Clube 100,5 FM" tvg-logo="https://glostv.com/wp-content/uploads/clube-FM-1005-1.webp" group-title="Musica",Rádio Clube 100,5 FM
