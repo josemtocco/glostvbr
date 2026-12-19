@@ -5,8 +5,6 @@ https://stream.ichibansys.com:3230/hybrid/play.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="araruna-tv" tvg-name="Araruna TV" tvg-logo="https://glostv.com/wp-content/uploads/Araruna-TV.webp" group-title="Variedades",Araruna TV
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
-#EXTINF:-1 tvg-id="artv" tvg-name="ARTV" tvg-logo="https://glostv.com/wp-content/uploads/ARTV-2.webp" group-title="Variedades",ARTV
-https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 #EXTINF:-1 tvg-id="awtv" tvg-name="AWTV" tvg-logo="https://glostv.com/wp-content/uploads/AW-TV.webp" group-title="Variedades",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="bdc-tv" tvg-name="BDC TV" tvg-logo="https://glostv.com/wp-content/uploads/bdc.webp" group-title="Variedades",BDC TV
@@ -191,8 +189,6 @@ https://cpbr.appflux.com.br:2000/hls/tvimslive/tvimslive.m3u8
 https://br5093.streamingdevideo.com.br/tvguarulhos/tvguarulhos/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-hortolandia-ao-vivo" tvg-name="TV Hortolândia" tvg-logo="https://glostv.com/wp-content/uploads/TV-Hortolandia.webp" group-title="Variedades",TV Hortolândia
 https://s1.tvr.ovh/video83070/video83070/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-inforbahia" tvg-name="TV InforBahia" tvg-logo="https://glostv.com/wp-content/uploads/TV-Infor-bahia.webp" group-title="Variedades",TV InforBahia
-https://stmv4.voxtvhd.com.br/tvinforbahia/tvinforbahia/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-interior" tvg-name="TV Interior" tvg-logo="https://glostv.com/wp-content/uploads/TV-interior.webp" group-title="Variedades",TV Interior
 https://live.tvinterior.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="tv-liberdade-pacajus" tvg-name="TV Liberdade Pacajus" tvg-logo="https://glostv.com/wp-content/uploads/radio-e-TV-Liberdade.webp" group-title="Variedades",TV Liberdade Pacajus
