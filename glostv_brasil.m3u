@@ -326,7 +326,7 @@ https://tv.ortv.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-id="rbtv" tvg-name="RBTV" tvg-logo="https://glostv.com/wp-content/uploads/RBTV.webp" group-title="Filmes",RBTV
 https://redebrasileira.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="rede-brasil-de-televisao" tvg-name="Rede Brasil de Televisão" tvg-logo="https://glostv.com/wp-content/uploads/rede-brasil-1000-1.webp" group-title="Filmes",Rede Brasil de Televisão
-https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="rede-mundo-tv-sp" tvg-name="Rede Mundo TV – SP" tvg-logo="https://glostv.com/wp-content/uploads/a4702cdca0afcaf32b119d6035963bf5-1.webp" group-title="Filmes",Rede Mundo TV – SP
 https://video03.logicahost.com.br/redemundotvsat/redemundotvsat/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-utv-brasil" tvg-name="Rede UTV Brasil" tvg-logo="https://glostv.com/wp-content/uploads/rede-UTV.webp" group-title="Filmes",Rede UTV Brasil
@@ -453,7 +453,7 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-beltrao" tvg-name="TV Beltrão" tvg-logo="https://glostv.com/wp-content/uploads/TV-Beltrao-Copia.webp" group-title="Cultura",TV Beltrão
 https://video04.logicahost.com.br/tvbeltrao/tvbeltrao/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-brasil" tvg-name="TV Brasil" tvg-logo="https://glostv.com/wp-content/uploads/tv-brasil-22-1.webp" group-title="Cultura",TV Brasil
+#EXTINF:-1 tvg-id="tv-brasil" tvg-name="TV Brasil Ao" tvg-logo="https://glostv.com/wp-content/uploads/tv-brasil-22-1.webp" group-title="Cultura",TV Brasil Ao
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="tv-brasil-central" tvg-name="TV Brasil Central" tvg-logo="https://glostv.com/wp-content/uploads/tv-brasil-central.webp" group-title="Cultura",TV Brasil Central
 https://tbc.zoeweb.tv/tbc/tbc/playlist.m3u8
