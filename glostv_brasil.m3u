@@ -167,10 +167,8 @@ https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-ecovale" tvg-name="TV Ecovale" tvg-logo="https://glostv.com/wp-content/uploads/Eco-Vale.webp" group-title="Variedades",TV Ecovale
 https://5ad482a77183d.streamlock.net/portalecovalegmail.com/portalecovalegmail.com/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-foz" tvg-name="TV Foz" tvg-logo="https://glostv.com/wp-content/uploads/TV-Foz-1.webp" group-title="Variedades",TV Foz
-https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-foz-sao-mateus" tvg-name="TV FOZ São Mateus" tvg-logo="https://glostv.com/wp-content/uploads/TV-foz-ES.webp" group-title="Variedades",TV FOZ São Mateus
-https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
+https://video11.logicahost.com.br/tvfozlinhares/tvfozlinhares/playlist.m3u8?token=pcf0e6df63867e96e
 #EXTINF:-1 tvg-id="tv-gallo" tvg-name="TV Gallo" tvg-logo="https://glostv.com/wp-content/uploads/TV-Gallo-.webp" group-title="Variedades",TV Gallo
 https://5c483b9d1019c.streamlock.net/8202/8202/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-gazeta-go" tvg-name="TV Gazeta GO" tvg-logo="https://glostv.com/wp-content/uploads/tv-gazeta.webp" group-title="Variedades",TV Gazeta GO
@@ -247,8 +245,6 @@ https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
 https://live.cdn.upx.com/7550/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sete-lagoas" tvg-name="TV sete Lagoas" tvg-logo="https://glostv.com/wp-content/uploads/TV-sete-Lagoas-.webp" group-title="Variedades",TV sete Lagoas
 https://video04.logicahost.com.br/santiagoproducoes/santiagoproducoes/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-sul" tvg-name="TV Sul" tvg-logo="https://glostv.com/wp-content/uploads/TV-Sul.webp" group-title="Variedades",TV Sul
-https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-todo-dia" tvg-name="TV Todo Dia" tvg-logo="https://glostv.com/wp-content/uploads/tododia.webp" group-title="Variedades",TV Todo Dia
 https://br5093.streamingdevideo.com.br/tvtododia/tvtododia/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-votorantim" tvg-name="TV Votorantim" tvg-logo="https://glostv.com/wp-content/uploads/TV-Votorantim.webp" group-title="Variedades",TV Votorantim
