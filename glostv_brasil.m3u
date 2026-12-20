@@ -411,8 +411,6 @@ https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 https://stmv1.conectastreaming.com/novaera/novaera/playlist.m3u8
 #EXTINF:-1 tvg-id="q-fm" tvg-name="Q FM" tvg-logo="https://glostv.com/wp-content/uploads/Q-FM.webp" group-title="Musica",Q FM
 https://qfm.sistemasgerais.com.br//hlsq/index.m3u8
-#EXTINF:-1 tvg-id="radio-clube-1005-fm" tvg-name="Rádio Clube 100,5 FM" tvg-logo="https://glostv.com/wp-content/uploads/clube-FM-1005-1.webp" group-title="Musica",Rádio Clube 100,5 FM
-https://live.cdn.upx.com/5e5c_5/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="radio-clube-1055-fm" tvg-name="Rádio Clube 105,5 FM" tvg-logo="https://glostv.com/wp-content/uploads/radio-clube-100.webp" group-title="Musica",Rádio Clube 105,5 FM
 https://clubefm1.brasilstream.com.br/hls/clubefm1/index.m3u8
 #EXTINF:-1 tvg-id="radio-redentor-df" tvg-name="Rádio Redentor DF" tvg-logo="https://glostv.com/wp-content/uploads/radio-redentor.webp" group-title="Musica",Rádio Redentor DF
