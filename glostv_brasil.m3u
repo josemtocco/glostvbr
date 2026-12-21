@@ -133,6 +133,8 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-antena-10" tvg-name="TV Antena 10" tvg-logo="https://glostv.com/wp-content/uploads/antena10.webp" group-title="Variedades",TV Antena 10
 https://srt01.logicahost.com.br/a10mais/index.m3u8
+#EXTINF:-1 tvg-id="tv-arapuan" tvg-name="TV Arapuan" tvg-logo="https://glostv.com/wp-content/uploads/TV-Arapuan-2.webp" group-title="Variedades",TV Arapuan
+https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-aratu" tvg-name="TV Aratu" tvg-logo="https://glostv.com/wp-content/uploads/TV-Aratu.webp" group-title="Variedades",TV Aratu
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-avant" tvg-name="TV Avant" tvg-logo="https://glostv.com/wp-content/uploads/Avant.webp" group-title="Variedades",TV Avant
@@ -167,6 +169,8 @@ https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-ecovale" tvg-name="TV Ecovale" tvg-logo="https://glostv.com/wp-content/uploads/Eco-Vale.webp" group-title="Variedades",TV Ecovale
 https://5ad482a77183d.streamlock.net/portalecovalegmail.com/portalecovalegmail.com/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-foz" tvg-name="TV Foz" tvg-logo="https://glostv.com/wp-content/uploads/TV-Foz-1.webp" group-title="Variedades",TV Foz
+https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-foz-sao-mateus" tvg-name="TV FOZ São Mateus" tvg-logo="https://glostv.com/wp-content/uploads/TV-foz-ES.webp" group-title="Variedades",TV FOZ São Mateus
 https://video11.logicahost.com.br/tvfozlinhares/tvfozlinhares/playlist.m3u8?token=pcf0e6df63867e96e
 #EXTINF:-1 tvg-id="tv-gallo" tvg-name="TV Gallo" tvg-logo="https://glostv.com/wp-content/uploads/TV-Gallo-.webp" group-title="Variedades",TV Gallo
