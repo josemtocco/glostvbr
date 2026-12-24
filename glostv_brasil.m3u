@@ -519,8 +519,6 @@ https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/fdc85437d7631afb5
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-advir" tvg-name="Rede Advir" tvg-logo="https://glostv.com/wp-content/uploads/rede-advir-1-150x150.webp" group-title="Evangelica",Rede Advir
 https://video11.logicahost.com.br/redeadvir01/redeadvir01/playlist.m3u8
-#EXTINF:-1 tvg-id="rede-boas-novas" tvg-name="Rede Boas Novas" tvg-logo="https://glostv.com/wp-content/uploads/boa-nova-TV.webp" group-title="Evangelica",Rede Boas Novas
-https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-gospel" tvg-name="Rede Gospel" tvg-logo="https://glostv.com/wp-content/uploads/REDE-GOSPEL-1-1.webp" group-title="Evangelica",Rede Gospel
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-mais-familia" tvg-name="Rede Mais Família" tvg-logo="https://glostv.com/wp-content/uploads/rede-mais.webp" group-title="Evangelica",Rede Mais Família
