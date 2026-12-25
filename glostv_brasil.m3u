@@ -595,8 +595,6 @@ https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="com-brasil-tv" tvg-name="Com Brasil TV" tvg-logo="https://glostv.com/wp-content/uploads/tv-com-brasil.webp" group-title="Publicos",Com Brasil TV
 https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-assembleia-bahia" tvg-name="TV Assembléia Bahia" tvg-logo="https://glostv.com/wp-content/uploads/Alba.webp" group-title="Publicos",TV Assembléia Bahia
-https://live.mediastreaming.com.br/alba/cdn.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-assembleia-ms" tvg-name="TV Assembleia MS" tvg-logo="https://glostv.com/wp-content/uploads/TV-Assembleia-MS.webp" group-title="Publicos",TV Assembleia MS
 https://live.stream.al.ms.gov.br/memfs/936d09fa-2827-4002-a58f-085c1826aab9.m3u8
 #EXTINF:-1 tvg-id="tv-camara" tvg-name="TV Câmara" tvg-logo="https://glostv.com/wp-content/uploads/TV-Camera-1.webp" group-title="Publicos",TV Câmara
