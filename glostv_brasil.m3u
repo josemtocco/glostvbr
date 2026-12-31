@@ -367,8 +367,6 @@ https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 https://cdn.mbcbrasil.tv.br/tv3_web/index.m3u8?cookieCheck=1
 #EXTINF:-1 tvg-id="tvc-para" tvg-name="TVC Pará" tvg-logo="https://glostv.com/wp-content/uploads/tvc-1-1.webp" group-title="Filmes",TVC Pará
 https://srt01.logicahost.com.br/tvcbelem/index.m3u8
-#EXTINF:-1 tvg-id="bs-tv" tvg-name="BS TV" tvg-logo="https://glostv.com/wp-content/uploads/bs-tv.webp" group-title="Seriados",BS TV
-https://br5093.streamingdevideo.com.br/bstv/bstv/playlist.m3u8
 #EXTINF:-1 tvg-id="reviva-tv" tvg-name="Reviva TV" tvg-logo="https://glostv.com/wp-content/uploads/Reviva.webp" group-title="Seriados",Reviva TV
 https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
 #EXTINF:-1 tvg-id="seven-tv" tvg-name="Seven TV" tvg-logo="https://glostv.com/wp-content/uploads/seven-TV-1.webp" group-title="Seriados",Seven TV
