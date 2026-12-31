@@ -105,6 +105,8 @@ https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 #EXTINF:-1 tvg-id="sbt-para" tvg-name="SBT Pará" tvg-logo="https://glostv.com/wp-content/uploads/SBT-para-1-1.webp" group-title="Variedades",SBT Pará
 https://video05.logicahost.com.br/tvguajara/tvguajara/main_stream.m3u8
+#EXTINF:-1 tvg-id="sbt-rio" tvg-name="SBT Rio" tvg-logo="https://glostv.com/wp-content/uploads/sbt-rio-1-1.webp" group-title="Variedades",SBT Rio
+https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 #EXTINF:-1 tvg-id="sictv-rondonia" tvg-name="SICTV (Rondônia)" tvg-logo="https://glostv.com/wp-content/uploads/sicTV.webp" group-title="Variedades",SICTV (Rondônia)
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8?token=10625035048351615000
 #EXTINF:-1 tvg-id="tela-brasil-tv" tvg-name="Tela Brasil TV" tvg-logo="https://glostv.com/wp-content/uploads/Tela-Brasil-Tv-.webp" group-title="Variedades",Tela Brasil TV
@@ -281,6 +283,8 @@ https://5ad482a77183d.streamlock.net/cleuzaviamorena.com/cleuzaviamorena.com/pla
 https://video01.brascast.com/cypriano46326/cypriano46326/playlist.m3u8
 #EXTINF:-1 tvg-id="vivax-tv" tvg-name="Vivax TV" tvg-logo="https://glostv.com/wp-content/uploads/vivaxTV.webp" group-title="Variedades",Vivax TV
 https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
+#EXTINF:-1 tvg-id="vv8-tv" tvg-name="VV8 TV" tvg-logo="https://glostv.com/wp-content/uploads/8-VV8-TV.webp" group-title="Variedades",VV8 TV
+https://video01.brascast.com/seap8272/seap8272/playlist.m3u8
 #EXTINF:-1 tvg-id="web-tv-alternativa" tvg-name="WEB TV Alternativa" tvg-logo="https://glostv.com/wp-content/uploads/WEB-TV-Alternativa1-1.webp" group-title="Variedades",WEB TV Alternativa
 https://video04.logicahost.com.br/webtvalternativa/webtvalternativa/playlist.m3u8
 #EXTINF:-1 tvg-id="web-tv-parana" tvg-name="Web TV Paraná" tvg-logo="https://glostv.com/wp-content/uploads/webTV-parana-1.webp" group-title="Variedades",Web TV Paraná
@@ -459,7 +463,7 @@ https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-cidade-10" tvg-name="TV Cidade 10" tvg-logo="https://glostv.com/wp-content/uploads/TV-Cidade-.webp" group-title="Cultura",TV Cidade 10
 https://video10.logicahost.com.br/tvcidade10/tvcidade10/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-cultura" tvg-name="TV Cultura" tvg-logo="https://glostv.com/wp-content/uploads/TV-Cultura.webp" group-title="Cultura",TV Cultura
+#EXTINF:-1 tvg-id="tv-cultura" tvg-name="TV Cultura Ao Vivo Agora" tvg-logo="https://glostv.com/wp-content/uploads/TV-Cultura.webp" group-title="Cultura",TV Cultura Ao Vivo Agora
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="tv-do-povo-ao-vivo" tvg-name="TV do Povo" tvg-logo="https://glostv.com/wp-content/uploads/TV-do-povo123-1.webp" group-title="Cultura",TV do Povo
 https://video11.logicahost.com.br/tvdopovo/tvdopovo/playlist.m3u8
